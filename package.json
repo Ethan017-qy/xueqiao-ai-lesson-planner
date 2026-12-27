@@ -1,0 +1,14 @@
+{
+  "name": "xueqiao-ai-lesson-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "无需账号、自带 API 的本地高中 AI 备课工具",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
